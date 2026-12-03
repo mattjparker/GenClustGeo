@@ -1,4 +1,4 @@
-# Supplementary code for: *TOWARDS MORPHOLOGICAL NEUTRALITY IN SPATIAL CLUSTERING: EXPOSING AND CORRECTING CLUMPINESS BIAS IN CLUSTGEO*
+# Supplementary code to implement the GenClustGeo algorithm 
 
 This directory contains code to implement the GenClustGeo algorithm and analyse the motivating data of self-reported bad health from across Glasgow and contains the following:
 
