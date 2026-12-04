@@ -14,6 +14,7 @@
 
 # D1 - The dissimilarity matrix from the N spatial locations, 
 #      which can be obtained from the output of get.dissimilarity.matrices 
+
 # alpha - The value of the mixing parameter alpha in [0,1].
 
 # cov.linkage - The chosen covariate linkage measure, which can be: 
